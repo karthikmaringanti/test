@@ -2,6 +2,10 @@
 
 A minimal repository containing required community health files and a sample shell script.
 
+## Status
+- First feature branch created: `feature/first-pr`
+- Preparing initial Pull Request to merge into `main`
+
 ## Files
 - `LICENSE`: Apache License, Version 2.0
 - `README.md`: Project overview and usage
