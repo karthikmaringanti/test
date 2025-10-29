@@ -1,30 +1,34 @@
-# test
+# Foodies Restaurant — Capstone Web Project
 
-A minimal repository containing required community health files and a sample shell script.
+A responsive single-page application built with React + Vite. It demonstrates core front-end skills: mockups, dynamic components, routing, appointment booking, notifications, reviews, and basic profile management.
 
-## Status
-- First feature branch created: `feature/first-pr`
-- Preparing initial Pull Request to merge into `main`
+## Features
+- Home, Menu, About, Contact pages
+- Appointment booking form with validation
+- Notification center with success/info messages
+- Reviews: text + 1–5 star rating, list rendering
+- Profile management: update display name
+- Navbar with active link styling and React Router navigation
 
-## Files
-- `LICENSE`: Apache License, Version 2.0
-- `README.md`: Project overview and usage
-- `CODE_OF_CONDUCT`: Community conduct guidelines
-- `CONTRIBUTING.md`: Contribution and PR guidelines
-- `simple-interest.sh`: Bash script to compute simple interest
+## Getting Started
+- Install: `npm install`
+- Run dev server: `npm run dev`
+- Open: the terminal prints a local URL (e.g. `http://localhost:5174/`)
 
-## Usage: simple-interest.sh
-Calculate simple interest with principal, rate (% per year), and time (years).
+## Build & Deploy
+- Build: `npm run build` (outputs `dist/`)
+- Deploy (GitHub Pages): `npm run deploy`
+  - Served at: `https://karthikmaringanti.github.io/test/`
 
-```
-./simple-interest.sh <principal> <rate_percent> <time_years>
-```
+## Repository & Screenshots
+- Repo: https://github.com/karthikmaringanti/test
+- Screenshots folder (branch `feature/first-pr`): https://github.com/karthikmaringanti/test/tree/feature/first-pr/screenshots
 
-Example:
-```
-./simple-interest.sh 1000 5 2
-```
-Output includes interest and total amount.
+## Tech Stack
+- React 19, React Router
+- Vite 7, @vitejs/plugin-react
+- Vanilla CSS
 
-## License
-This project is licensed under the Apache License, Version 2.0. See `LICENSE` for details.
+## Notes
+- For GitHub Pages, the site is published from the `gh-pages` branch with Vite `base` set to `/test/`.
+- Update the `screenshots/` folder as you complete tasks.
