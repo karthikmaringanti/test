@@ -1,0 +1,30 @@
+/* Global styles */
+:root { --primary:#d35400; --bg:#fafafa; }
+body { margin:0; font-family: system-ui, Arial, sans-serif; background:var(--bg); color:#222; }
+
+.app main { max-width: 1000px; margin: 20px auto; padding: 0 16px; }
+.footer { text-align:center; padding:20px; color:#777; }
+
+/* Utility */
+.container { max-width: 1000px; margin: 0 auto; padding: 16px; }
+.grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+.card { background:#fff; border:1px solid #eee; border-radius:12px; padding:14px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+
+/* Hero */
+.hero { background:#fff; border:1px solid #eee; border-radius:14px; padding:24px; text-align:center; margin-bottom:20px; }
+.hero h1 { margin:0 0 8px; color:var(--primary); }
+.hero .cta { margin-top:16px; display:flex; gap:10px; justify-content:center; }
+.btn { display:inline-block; padding:10px 14px; border-radius:8px; border:1px solid #ddd; text-decoration:none; color:#333; background:#fff; }
+.btn.primary { background:var(--primary); color:#fff; border-color:var(--primary); }
+
+/* Menu */
+.menu { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:10px; }
+.menu-item { display:flex; align-items:center; justify-content:space-between; background:#fff; border:1px solid #eee; border-radius:12px; padding:12px; }
+.menu-item h3 { margin:0; }
+.price { font-weight:700; color:#222; }
+
+/* Form */
+.form { display:grid; gap:12px; max-width:500px; }
+.form label { display:grid; gap:6px; }
+.form input, .form textarea { padding:10px; border:1px solid #ddd; border-radius:8px; }
+.form button { padding:10px 14px; border-radius:8px; border:none; background:var(--primary); color:#fff; cursor:pointer; }
